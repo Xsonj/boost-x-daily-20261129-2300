@@ -1,1 +1,1 @@
-{"name":"boost-x-daily-20261129-2300","private":true,"type":"module"}
+{"description":"Deliverable for the make.fun boost-x-daily-20261129-2300 bounty: the four @kinodery quote posts and a Node 22 program that copies POSTS.json to /output.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"boost-x-daily-20261129-2300","scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
