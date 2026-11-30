@@ -11,7 +11,19 @@ carries the account play code.
 3. https://x.com/kinodery/status/2127230993077527002
 4. https://x.com/kinodery/status/2127233323328311394
 
+The same list is stored in machine-readable form in `POSTS.json`.
+
 ## What main.ts does
 
 `main.ts` (Node 22) copies `POSTS.json` from the repo root into `/output/`
-(creating the directory if needed) and prints a confirmation line.
+(creating the directory if needed) and prints a confirmation line. If
+`POSTS.json` is missing, or the copy fails, it prints a clear error and
+exits with a non-zero status.
+
+## Running main.ts
+
+```sh
+node --experimental-strip-types main.ts
+```
+
+This writes `/output/POSTS.json`, identical to the `POSTS.json` in this repo.
