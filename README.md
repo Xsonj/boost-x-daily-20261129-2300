@@ -1,5 +1,9 @@
 # Boost make.fun on X — boost-x-daily-20261129-2300
 
+[![make.fun · boost-x-daily-20261129-2300](https://make.fun/badge/boost-x-daily-20261129-2300.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-2300/Xsonj/boost-x-daily-20261129-2300/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-2300/Xsonj/boost-x-daily-20261129-2300/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+
 This repo holds the four quote posts made by @kinodery for the make.fun
 boost-x-daily bounty. Each post quotes a different @makefunai post and
 carries the account play code.
