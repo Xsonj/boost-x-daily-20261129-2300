@@ -1,25 +1,24 @@
-import { copyFileSync, existsSync, mkdirSync } from "node:fs";
+import { copyFile, mkdir } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// Directory containing this script (the repo root when run in place).
 const scriptDir = dirname(fileURLToPath(import.meta.url));
-
 const source = join(scriptDir, "POSTS.json");
 const outputDir = "/output";
 const destination = join(outputDir, "POSTS.json");
 
 if (!existsSync(source)) {
-  console.error(`error: POSTS.json not found next to main.ts (looked in ${scriptDir})`);
+  console.error(`Error: POSTS.json not found at ${source}`);
   process.exit(1);
 }
 
 try {
-  mkdirSync(outputDir, { recursive: true });
-  copyFileSync(source, destination);
+  await mkdir(outputDir, { recursive: true });
+  await copyFile(source, destination);
 } catch (err) {
-  const reason = err instanceof Error ? err.message : String(err);
-  console.error(`error: failed to copy POSTS.json to ${destination}: ${reason}`);
+  const message = err instanceof Error ? err.message : String(err);
+  console.error(`Error: failed to copy POSTS.json: ${message}`);
   process.exit(1);
 }
 
